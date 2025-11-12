@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin — Cupcake Store</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <img src="/cupcake-icon.svg" alt="Cupcake Logo" />
+        <div>
+          <h1>Admin — Cupcake Store</h1>
+          <div class="subtitle">Painel administrativo</div>
+        </div>
+      </div>
+      <a href="/" class="admin-btn">Voltar à loja</a>
+    </header>
+
+    <main>
+      <section id="login-section">
+        <h2>Login Admin</h2>
+        <form id="login-form">
+          <input name="password" placeholder="Senha admin" type="password" required />
+          <button>Entrar</button>
+        </form>
+      </section>
+
+      <section id="admin-panel" style="display:none;">
+        <div class="admin-grid">
+          <div>
+            <h2>Gerenciar Cupcakes</h2>
+            <form id="add-cupcake-form">
+              <input name="name" placeholder="Nome" required />
+              <input name="price" placeholder="Preço (ex: 8.50)" required />
+              <input name="image" placeholder="URL da imagem (opcional)" />
+              <textarea name="description" placeholder="Descrição"></textarea>
+              <button type="submit">Adicionar</button>
+            </form>
+            <div id="cupcake-list"></div>
+          </div>
+          <div>
+            <h2>Pedidos</h2>
+            <div id="orders-list"></div>
+            <button id="logout-btn">Logout</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <script src="/admin.js"></script>
+</body>
+</html>

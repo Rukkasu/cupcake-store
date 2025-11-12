@@ -1,0 +1,46 @@
+:root{
+  --bg:#f6f7fb;--card:#fff;--muted:#6b7280;--accent:#f97316;--accent-2:#a78bfa;
+  --radius:12px;--maxw:1100px;
+  --status-novo:#f3f4f6;--status-em_preparo:#fff6ed;--status-enviado:#f3eefb;--status-concluido:#e9fbf0;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;background:linear-gradient(180deg,#fbfdff 0%,var(--bg) 100%);color:#111827;margin:0;padding:24px;display:flex;justify-content:center}
+.wrap{width:100%;max-width:var(--maxw)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px;background:transparent;padding:8px 0}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:48px;height:48px;object-fit:cover;border-radius:8px}
+.logo h1{margin:0;font-size:1.25rem;line-height:1}
+.logo .subtitle{margin-top:4px;font-size:0.85rem;color:var(--muted)}
+.admin-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:8px 12px;border-radius:10px;text-decoration:none;color:#fff;font-weight:600;background:linear-gradient(90deg,var(--accent),var(--accent-2));box-shadow:0 6px 14px rgba(167,139,250,0.12);transition:transform .12s,box-shadow .12s;white-space:nowrap}
+main{display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start}
+@media(max-width:900px){main{grid-template-columns:1fr;padding-bottom:40px}.sidebar{order:2}}
+.card{border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(16,24,40,0.06);display:flex;flex-direction:column;gap:10px;align-items:flex-start;overflow:hidden;overflow-wrap:break-word;word-break:break-word}
+.order-details{background:#fafafa;border-radius:8px;padding:8px 10px;margin-top:8px;width:100%}
+.status-novo{background:var(--status-novo)!important}
+.status-em_preparo{background:var(--status-em_preparo)!important}
+.status-enviado{background:var(--status-enviado)!important}
+.status-concluido{background:var(--status-concluido)!important}
+#catalog{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card-item{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(16,24,40,0.06);display:flex;gap:12px;align-items:flex-start}
+.card-item img{width:96px;height:96px;object-fit:cover;border-radius:10px;flex-shrink:0}
+.card-item .info{flex:1}
+.card-item h3{margin:0;font-size:1.05rem;display:flex;justify-content:space-between;align-items:center}
+card-item p{margin:8px 0 12px;color:var(--muted);font-size:0.95rem}
+.actions{display:flex;gap:12px;align-items:center}
+button{cursor:pointer;border:0;padding:8px 12px;border-radius:10px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:white;font-weight:600}
+.btn-ghost{background:#fff;color:var(--muted);box-shadow:inset 0 0 0 1px rgba(0,0,0,0.04)}
+.sidebar{background:transparent}
+panel{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06);margin-bottom:12px}
+#cart-items div{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #efefef}
+.qty-controls{display:flex;gap:6px;align-items:center}
+.qty-controls button{padding:6px 8px;border-radius:8px;background:#f3f4f6;color:#111}
+.total{font-weight:700;font-size:1.1rem;margin-top:8px;display:flex;justify-content:space-between;align-items:center}
+form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6e9ef;margin-bottom:8px;}
+form button{width:100%;margin-top:6px}
+.admin-grid{display:grid;grid-template-columns:1fr 360px;gap:12px}
+@media(max-width:900px){.admin-grid{grid-template-columns:1fr}}
+.small{font-size:0.9rem;color:var(--muted)}
+/* modal */
+.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,0.35);display:flex;align-items:center;justify-content:center;z-index:10000}
+.modal{background:#fff;padding:18px;border-radius:12px;min-width:320px;max-width:720px;box-shadow:0 10px 30px rgba(0,0,0,0.12)}
+.modal form{display:flex;flex-direction:column;gap:8px}.modal input,.modal textarea{width:100%;padding:8px;border-radius:8px;border:1px solid #e6e9ef}

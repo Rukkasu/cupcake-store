@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Loja de Cupcakes</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <img src="/cupcake-icon.svg" alt="Cupcake Logo" />
+        <div>
+          <h1>Cupcake Store</h1>
+          <div class="subtitle">Loja de Cupcakes</div>
+        </div>
+      </div>
+      <a href="/admin.html" class="admin-btn">Admin</a>
+    </header>
+
+    <main>
+      <section id="catalog"></section>
+
+      <div class="sidebar">
+        <div class="panel">
+          <h2>Carrinho</h2>
+          <div id="cart-items"></div>
+          <div class="total">Total: <span id="cart-total">R$ 0,00</span></div>
+          <button id="checkout-btn">Finalizar compra</button>
+        </div>
+
+        <div class="panel" id="checkout" style="display:none;">
+          <h2>Finalizar Pedido</h2>
+          <form id="checkout-form">
+            <input required name="customer_name" placeholder="Seu nome" />
+            <input required name="street" placeholder="Rua" />
+            <input required name="number" placeholder="Número" />
+            <input required name="phone" placeholder="Telefone" />
+            <button type="submit">Enviar pedido</button>
+            <button id="cancel-checkout" type="button">Cancelar</button>
+          </form>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
